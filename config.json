@@ -20,7 +20,7 @@
   },
   "adminBot": [
     "61596918068982",
-    "61591989445691",
+    "100087924843718",
     "100000732204081"
   ],
   "reactUnsend": {
@@ -33,7 +33,7 @@
     "enable": false,
     "whiteListIds": [
       "61596918068982",
-      "100000732204081"
+      "100087924843718"
     ],
     "notes": "If enabled, only IDs in whiteListIds can use the bot."
   },
