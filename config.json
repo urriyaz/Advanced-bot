@@ -15,7 +15,7 @@
   "nickNameBot": "HackerRYZܔ2☯乡",
   "prefix": ".",
   "adminOnly": {
-    "enable": false,
+    "enable": true,
     "ignoreCommand": []
   },
   "adminBot": [
