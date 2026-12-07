@@ -32,7 +32,7 @@ module.exports = {
 			session2: "noon",
 			session3: "afternoon",
 			session4: "evening",
-			welcomeMessage: "Thank you for inviting me to the group!\nBot prefix: %1\nTo view the list of commands, please enter: %1help",
+			welcomeMessage: "কি অবস্থা সবার । আমাকে গ্রুপে এড দিছো ভালো কথা তোমরা আমাকে চিনো তো 🙂",
 			multiple1: "you",
 			multiple2: "you guys"
 		}
